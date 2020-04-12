@@ -9,6 +9,7 @@ Here's a [start](https://github.com/gemna117/quake/wiki/2d-top-down-map) of what
 4/11 I finished the level with 3 different colored sections. Some questions that came up during the process was how the layout should be set up and how to close up open area sections without any leaks in a way that visually made sense. 
 ![](https://github.com/gemna117/quake/blob/master/pictures/color%20code%20greyboxing.png)
 ![](https://github.com/gemna117/quake/blob/master/pictures/color%20code.png)
+![](https://github.com/gemna117/quake/blob/master/pictures/color%20code%20green%20section.png)
 
 4/11 I'm currently working on getting the level to compile, so I haven't been able to test it let alone let anyone else play test it. 
 
