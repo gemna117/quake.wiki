@@ -15,3 +15,4 @@ For example, this hallway leads to an open area. I questioned whether the hallwa
 
 4/11 I'm currently working on getting the level to compile, so I haven't been able to test it let alone let anyone else play test it. 
 
+4/14 I'm currently working on sharing my map to be playtested. As soon as it's released and I've received some feedback, I'll provide an update.
